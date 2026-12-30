@@ -85,7 +85,7 @@ export function App() {
   );
 
   const cliCommand = useMemo(() => {
-    const parts = ['npx curl2spring', `--target ${target}`, `--lang ${language}`];
+    const parts = ['curl2spring', `--target ${target}`, `--lang ${language}`];
     if (!generateDto) parts.push('--no-dto');
     if (secretMode !== 'env') parts.push(`--secrets ${secretMode}`);
     if (!includeImports) parts.push('--no-imports');

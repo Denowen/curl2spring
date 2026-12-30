@@ -107,6 +107,17 @@ String response = restClient.post()
 
 ## CLI Usage
 
+> **Note:** `curl2spring` is not published to the npm registry yet (`npx curl2spring` is planned for an upcoming release). For now, build and link it locally from this repository:
+
+```bash
+git clone https://github.com/Denowen/curl2spring.git
+cd curl2spring
+npm install && npm run build
+npm link -w curl2spring
+```
+
+Or run it directly without linking: `node packages/cli/dist/index.js [options]`.
+
 ```bash
 # Pipe a curl command from stdin
 echo 'curl -H "Authorization: Bearer tok" https://api.github.com/user' | curl2spring
