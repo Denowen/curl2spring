@@ -1,0 +1,20 @@
+{
+  "name": "curl2spring",
+  "version": "0.1.0",
+  "description": "CLI to convert cURL commands into Spring RestClient, WebClient, or @HttpExchange code (Java & Kotlin)",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "curl2spring": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@curl2spring/core": "0.1.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "curl2spring",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Convert cURL commands into idiomatic Spring RestClient, WebClient, and @HttpExchange code (Java & Kotlin)",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @curl2spring/web",
+    "build": "npm run build -w @curl2spring/core && npm run build -w curl2spring && npm run build -w @curl2spring/web",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "npm run typecheck -w @curl2spring/core && npm run typecheck -w curl2spring && npm run typecheck -w @curl2spring/web"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0"
+  },
+  "overrides": {
+    "vite": "^6.0.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
